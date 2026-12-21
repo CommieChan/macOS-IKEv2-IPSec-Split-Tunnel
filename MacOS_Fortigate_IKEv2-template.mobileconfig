@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDescription</key>
+			<string>Configures high-performance split-tunnel IKEv2 for FortiGate 90G.</string>
+			<key>PayloadDisplayName</key>
+			<string>90G Core Split VPN</string>
+			<key>PayloadIdentifier</key>
+			<string>com.fortigate.vpn.ikev2.config</string>
+			<key>PayloadType</key>
+			<string>com.apple.vpn.managed</string>
+			<key>PayloadUUID</key>
+			<string>D3C5E7G9-4B6D-8F0J-2L4N-6P8R0T2V4X6Y</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>UserDefinedName</key>
+			<string>90G Core Split</string>
+			<key>VPNType</key>
+			<string>IKEv2</string>
+			<key>IKEv2</key>
+			<dict>
+				<key>RemoteAddress</key>
+				<string>[YOUR_REMOTE_ADDRESS]</string>
+				<key>RemoteIdentifier</key>
+				<string>[YOUR_REMOTE_IDENTIFIER]</string>
+				<key>SharedSecret</key>
+				<string>[YOUR_SHARED_SECRET]</string>
+				<key>ExtendedAuthEnabled</key>
+				<integer>1</integer>
+				<key>AuthName</key>
+				<string>[YOUR_USER_ID]</string>
+				<key>AuthPassword</key>
+				<string>[YOUR_PASSWORD]</string>
+				<key>UseConfigurationAttributeInternalIPSubnet</key>
+				<integer>1</integer>
+				<key>IKESecurityAssociationParameters</key>
+				<dict>
+					<key>EncryptionAlgorithm</key>
+					<string>AES-256</string>
+					<key>IntegrityAlgorithm</key>
+					<string>SHA2-256</string>
+					<key>DiffieHellmanGroup</key>
+					<integer>14</integer>
+					<key>LifeTimeInMinutes</key>
+					<integer>1440</integer>
+				</dict>
+				<key>ChildSecurityAssociationParameters</key>
+				<dict>
+					<key>EncryptionAlgorithm</key>
+					<string>AES-256</string>
+					<key>IntegrityAlgorithm</key>
+					<string>SHA2-256</string>
+					<key>DiffieHellmanGroup</key>
+					<integer>14</integer>
+					<key>LifeTimeInMinutes</key>
+					<integer>1440</integer>
+				</dict>
+				<key>IPv4</key>
+				<dict>
+					<key>OverridePrimary</key>
+					<integer>0</integer>
+				</dict>
+			</dict>
+			<key>DNS</key>
+			<dict>
+				<key>ServerAddresses</key>
+				<array>
+					<string>[YOUR_INTERNAL_DNS_IP]</string>
+				</array>
+				<key>SearchDomains</key>
+				<array>
+					<string>[YOUR_SEARCH_DOMAIN]</string>
+				</array>
+				<key>SupplementalMatchDomains</key>
+				<array>
+					<string>[YOUR_SEARCH_DOMAIN]</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>FortiGate 90G Core Split Configuration</string>
+	<key>PayloadIdentifier</key>
+	<string>com.fortigate.vpn.profile</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>E4F6H8J0-A2B4-4C6D-8E0F-2G4H6I8J0K2L</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
